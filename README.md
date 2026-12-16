@@ -1,121 +1,69 @@
-# Hassen Mohamed Hassen
+![Hassen Mohamed: AI systems that work end to end. LLMs, RAG, AI agents, Arabic NLP.](banner.svg)
 
-**Generative AI Engineer · RAG Systems · LLM Engineering · Arabic NLP**
+# Hassen Mohamed
 
-Minya, Egypt &nbsp;|&nbsp; [hassen.Mohamed3338@compit.aun.edu.eg](mailto:Hassen.Mohamed3338@compit.aun.edu.eg) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/hassen-mohamed-91539835b)
+**AI Engineer · LLMs, RAG & AI Agents · Arabic NLP**
 
----
+I build AI systems end to end: models, retrieval, backend and guardrails. I'm a fourth-year AI student at Assiut National University, finishing the Microsoft Machine Learning track at the Digital Egypt Pioneers Initiative (DEPI).
 
-AI engineer focused on building end-to-end retrieval-augmented generation (RAG) systems, LLM orchestration pipelines, and AI-integrated backends. Work spans embedding generation, hybrid retrieval, cross-encoder reranking, Arabic NLP engineering, and FastAPI microservice design. Approach is experimentation-driven — building, benchmarking, and optimizing rather than assembling off-the-shelf components.
+Open to AI engineering internships, junior roles and freelance projects.
 
----
-
-## Engineering Focus
-
-- **RAG Pipeline Architecture** — hybrid retrieval, fusion scoring, reranking, context assembly
-- **Vector & Sparse Retrieval** — FAISS, BM25, dense-sparse fusion, retrieval evaluation
-- **Arabic NLP Engineering** — morphological preprocessing, tokenization normalization, legal domain adaptation
-- **LLM Orchestration** — LangChain, Ollama, prompt engineering, hallucination reduction
-- **AI Backend Integration** — FastAPI AI microservices, REST API design, retrieval/generation decoupling
+[Email](mailto:marwanmezr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hassen-mohamed-91539835b)
 
 ---
 
-## Technical Stack
+## Featured projects
 
-| Category | Technologies |
+### [Heimdall: breast cancer decision support](https://github.com/hassenmohamed-mezr/heimdall_it_all)
+
+A research prototype that shows a doctor which screening patients need review first. I led the team of 7 and connected two models, an LLM assistant and the interface into one Arabic and English system.
+
+| Part | Approach | Result on unseen data |
+|---|---|---|
+| Clinical risk | Calibrated logistic regression and gradient boosting | ROC-AUC 0.645 on 597,859 exams |
+| Mammography | YOLOX crop, ConvNeXt-Tiny, Grad-CAM | Weighted ROC-AUC 0.774 on 3,523 images |
+| Assistant | LLM tool calling, safety rules enforced in code | Held against 16 of 16 red-team attacks |
+
+`Python` `FastAPI` `PyTorch` `scikit-learn` `Groq` · [Documentation and presentation](https://github.com/hassenmohamed-mezr/HEIMDALL-DEPI-GradProject)
+
+<sub>Research use only. Not a medical device and not clinically validated. The YOLOX detector is by <a href="https://github.com/dangnh0611/kaggle_rsna_breast_cancer">dangnh0611</a>.</sub>
+
+### [Lex AI: Egyptian Labor Law assistant](https://github.com/hassenmohamed-mezr/Egyptian_legal_ai_agent)
+
+A RAG system that answers Arabic questions over 295 law articles, with citations, on a local LLM.
+
+- **Understands stories, not only questions:** it rewrites a user's situation into 2–4 legal questions before searching.
+- **Hybrid search:** FAISS and BM25, with weights that adapt to query length, then cross-encoder reranking.
+- **Full context:** it rebuilds the whole article from its chunks, so the LLM never reads half a clause.
+
+`Python` `FastAPI` `FAISS` `BM25` `BGE-M3` `Qwen 2.5` `Ollama` `Streamlit`
+
+### [Hospital Information System with AI assistant](https://github.com/hassenmohamed-mezr/HospitalInformationSystem)
+
+Role-based workflows for admins, doctors and reception, with appointment overlap checks. A separate FastAPI service answers staff questions about using the system.
+
+`C#` `ASP.NET Core MVC` `Entity Framework Core` `SQLite` `FastAPI` `FAISS` `Gemini`
+
+---
+
+## Tech stack
+
+| Area | Tools |
 |---|---|
-| **Languages** | Python, SQL, C++, C#, Java |
-| **Generative AI & LLMs** | LangChain, Ollama, Qwen 2.5, Prompt Engineering, RAG Pipelines |
-| **NLP & Retrieval** | Sentence Transformers, Cross-Encoders, FAISS, BM25, Hybrid Search, Retrieval Fusion, Reranking |
-| **AI/ML Frameworks** | Hugging Face Transformers, PyTorch, TensorFlow, Scikit-learn |
-| **Backend & APIs** | FastAPI, ASP.NET MVC, REST APIs, JWT Auth, RBAC |
-| **Data Engineering** | Pandas, NumPy, Text Preprocessing, Dataset Cleaning |
-| **Tools & Platforms** | Git, Streamlit, SQLite |
+| **LLMs and agents** | RAG, tool calling, guardrails, prompting, LangChain, Ollama, Groq, Gemini |
+| **Retrieval and NLP** | FAISS, BM25, Sentence Transformers, cross-encoder reranking, query rewriting, Arabic text normalization |
+| **Machine learning** | PyTorch, TensorFlow, scikit-learn, Hugging Face, pandas, NumPy |
+| **Computer vision** | ConvNeXt, Grad-CAM, image augmentation, DICOM |
+| **Backend** | FastAPI, REST APIs, ASP.NET Core MVC, Entity Framework Core, SQLite |
+| **Languages** | Python, SQL, C#, C++, Java |
+
+**Learning now:** MCP, multi-step agents and production deployment.
+
+## More work
+
+- [ClusterFS](https://github.com/hassenmohamed-mezr/Virtual-File-System-Emulator): a FAT-style virtual file system with its own shell, in Python.
+- [Linear Programming Solver](https://github.com/hassenmohamed-mezr/Linear-Programming-Solver): a command-line tool that plots 2-variable problems and uses SciPy for larger ones.
 
 ---
 
-## Flagship Project
-
-### [Egyptian Legal AI System — Arabic Labor Law QA Engine](https://github.com/hassenmohamed-mezr/Egyptian_legal_ai_agent)
-
-> End-to-end RAG system for Arabic legal question answering over Egyptian labor law. Every layer is custom-designed — from document ingestion through retrieval fusion, reranking, and LLM response generation.
-
-**Architecture highlights:**
-
-- Hybrid retrieval combining dense vector search (FAISS + Sentence Transformers) with sparse keyword retrieval (BM25), fused via a weighted scoring mechanism to maximize recall and precision across retrieval modalities
-- Domain-specific chunking strategy for Arabic legal documents — handles clause boundaries, article hierarchies, and formal Arabic morphological ambiguities that break standard tokenization
-- Cross-encoder reranking as a second-stage refinement layer, improving candidate relevance before context passes to the LLM
-- Full query pipeline: natural language input → embedding generation → parallel BM25 + FAISS retrieval → weighted fusion → cross-encoder reranking → context assembly → Qwen 2.5 via Ollama
-- Addressed Arabic NLP challenges: morphological ambiguity, dialectal variation, inconsistent tokenization, noisy legal dataset preprocessing
-- Query expansion and dynamic chunk selection to improve LLM grounding accuracy on ambiguous legal queries
-- Exposed as a FastAPI service with structured endpoints, decoupling retrieval and generation from any frontend or integration layer
-- Iterative benchmarking over embedding model selection, chunk sizes, retrieval weights, and reranker thresholds against manual evaluation benchmarks
-
-`Python` `FAISS` `BM25` `Sentence Transformers` `Cross-Encoders` `LangChain` `FastAPI` `Qwen 2.5` `Ollama` `Arabic NLP`
-
----
-
-## Selected Projects
-
-### [Hospital Management System with Integrated AI Assistant](https://github.com/hassenmohamed-mezr/HospitalInformationSystem)
-
-Full-stack hospital management platform with a FastAPI-based RAG microservice integrated via REST API — demonstrating multi-service AI/backend architecture in a real operational context.
-
-- Standalone AI microservice decoupled from the main backend, integrated cleanly via REST
-- ASP.NET MVC backend with layered controller-service architecture handling multi-role workflows
-- JWT authentication and RBAC securing patient records and operations across user roles
-- RAG assistant retrieves contextually relevant medical records and operational data, reducing staff query overhead
-
-`C#` `ASP.NET MVC` `FastAPI` `Python` `SQLite` `RAG` `REST API`
-
----
-
-### [Breast Cancer Image Classification](https://github.com/hassenmohamed-mezr/Breast-Cancer-Image-Classification)
-
-Multi-model benchmarking pipeline for medical image classification, comparing classical ML approaches against CNN architectures with full custom training infrastructure.
-
-- Built a preprocessing pipeline from scratch — augmentation, normalization, noise reduction — without high-level wrappers
-- Custom training loop with manual backpropagation control and optimizer tuning
-- Achieved ~85% accuracy with classical baselines; improved generalization through CNN experimentation
-
-`Python` `TensorFlow` `Scikit-learn` `NumPy` `Medical Imaging`
-
----
-
-### [Linear Programming Solver](https://github.com/hassenmohamed-mezr/Linear-Programming-Solver)
-
-Constraint-based LP solver implementing optimization algorithms for multi-variable mathematical problems. Focused on algorithmic correctness, numerical stability, and clean computational design.
-
-`Python` `Mathematical Optimization` `Algorithmic Engineering`
-
----
-
-### [Virtual File System Emulator](https://github.com/hassenmohamed-mezr/Virtual-File-System-Emulator)
-
-Low-level file system simulation covering file allocation, directory management, and storage modeling. Built to develop systems-level thinking beyond typical application development.
-
-`C` `Operating Systems` `File Allocation` `Memory Simulation`
-
----
-
-## Current Technical Interests
-
-- Retrieval evaluation methodologies and benchmarking pipelines for RAG systems
-- Advanced Arabic NLP preprocessing and domain adaptation for legal and formal text
-- Multi-stage reranking architectures and retrieval quality optimization
-- Agentic LLM workflows and tool-augmented reasoning systems
-- AI backend design patterns — retrieval/generation decoupling, microservice integration
-
----
-
-## Engineering Philosophy
-
-Build systems that can be evaluated, not just demonstrated. Retrieval quality, grounding accuracy, and latency behavior matter more than getting an LLM to respond. Every architectural decision should be driven by what breaks at scale or under adversarial inputs — not what works in the tutorial.
-
----
-
-## Contact
-
-- **Email:** [Hassen.Mohamed3338@compit.aun.edu.eg](mailto:Hassen.Mohamed3338@compit.aun.edu.eg)
-- **LinkedIn:** [linkedin.com/in/hassen-mohamed-91539835b](https://linkedin.com/in/hassen-mohamed-91539835b)
-- **GitHub:** [github.com/hassenmohamed-mezr](https://github.com/hassenmohamed-mezr)
+> If a wrong answer could hurt someone, the rule belongs in code, not in the prompt.
