@@ -8,7 +8,7 @@ I build AI systems end to end: models, retrieval, backend and guardrails. I'm a 
 
 Open to AI engineering internships, junior roles and freelance projects.
 
-[Email](mailto:marwanmezr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hassen-mohamed-91539835b)
+**[Portfolio](https://hassenmohamed-mezr.github.io)** · [Email](mailto:marwanmezr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hassen-mohamed-91539835b)
 
 ---
 
