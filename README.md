@@ -28,7 +28,7 @@ A research prototype that shows a doctor which screening patients need review fi
 
 <sub>Research use only. Not a medical device and not clinically validated. The YOLOX detector is by <a href="https://github.com/dangnh0611/kaggle_rsna_breast_cancer">dangnh0611</a>.</sub>
 
-### [Lex AI: Egyptian Labor Law assistant](https://github.com/hassenmohamed-mezr/Egyptian_legal_ai_agent)
+### [Lex AI: Egyptian Labor Law assistant](https://github.com/hassenmohamed-mezr/Egyptian_legal_ai_agent/tree/v0-legacy)
 
 A RAG system that answers Arabic questions over 295 law articles, with citations, on a local LLM.
 
